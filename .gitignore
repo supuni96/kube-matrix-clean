@@ -9,4 +9,4 @@ crash.log
 *.exe
 
 # Ignore sensitive vars
-*.tfvars
+
